@@ -1,0 +1,6 @@
+{
+  "name": "Finanças M",
+  "description": "Aplicativo de gestão financeira pessoal completo e robusto com suporte a Meticais (MT), fechamento diário, metas, relatórios e conversão de câmbio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
